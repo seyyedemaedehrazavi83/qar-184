@@ -17,5 +17,5 @@ Test Run
 
 برای اجرای تست‌ها از دستور زیر استفاده کنید:
 
-bash
+bashلهف 
 python -m unittest
